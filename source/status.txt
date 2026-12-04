@@ -1,0 +1,4 @@
+1. Total rural revenue villages - 186
+2. Villages covered for preparing property cards-141
+3. Villages does not have house sites -15
+4. Villages in which households are either uder dispossession or difficult for georeferencing - 30

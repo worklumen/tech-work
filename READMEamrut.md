@@ -1,0 +1,22 @@
+# AMRUT 2.0 — Knowledge Repository
+
+Knowledge, orders, and guidelines repository for the **AMRUT 2.0** project (Survey of India / MoHUA geo-database mapping).
+
+## Contents
+
+- [`md/`](md/) — captured documents as Markdown (full details, dates, and summaries included in each file)
+- Guidelines, orders, and reference material will be added here as they arrive.
+
+## Document index
+
+| Date | Document | Summary |
+|---|---|---|
+| 2025-12-10 | [T-2763 — SAP Revision letter](md/2025-12-10_T-2763_SAP-Revision-Letter.md) | SoI order: 192 of 322 AMRUT 2.0 towns need revised State Action Plans |
+| — | [Annexure-I — State-wise Area Details](md/Annexure-I_State-Wise-Area-Details.md) | Town-wise area comparison (MoHUA vs State KML vs 1:2K grids); basis of the 192 figure |
+| — | [Status of AMRUT 2.0 Funds — tracker](md/Status-of-AMRUT-2.0-Funds-Tracker.md) | Empty tracking template for excess-area (>100 sqkm) payments due from states |
+
+## Conventions
+
+- One Markdown file per captured document, in `md/`, named `YYYY-MM-DD_Title.md` where the document carries a date.
+- Each file records: capture date, issuing authority, and full content (verbatim where useful).
+- No binary source files are kept — all details are captured in the Markdown itself.

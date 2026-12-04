@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "google-workspace": {
+      "command": "uvx",
+      "args": [
+        "google-workspace-mcp",
+        "--credentials-path",
+        "/home/zentop/.google_workspace_mcp/credentials/client_secrets.json"
+      ],
+      "env": {
+        "GOOGLE_WORKSPACE_TOOLS": "slides,docs,sheets,drive"
+      }
+    }
+  }
+}
