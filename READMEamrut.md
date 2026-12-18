@@ -11,6 +11,7 @@ Knowledge, orders, and guidelines repository for the **AMRUT 2.0** project (Surv
 
 | Date | Document | Summary |
 |---|---|---|
+| 2023-12-15 | [AMRUT 2.0 Signed MoU (SoI–MoHUA)](md/2023-12-15_AMRUT-2.0-Signed-MoU.md) | Signed MoU between Survey of India and MoHUA for drone-based GIS mapping of Class-II towns: scope, deliverables (ORI, DSM/DTM, Urban GIS DB, A0 maps), Rs. 18,000/sq.km, 4-stage payment, Annexures I & II, 194 towns |
 | 2025-12-10 | [T-2763 — SAP Revision letter](md/2025-12-10_T-2763_SAP-Revision-Letter.md) | SoI order: 192 of 322 AMRUT 2.0 towns need revised State Action Plans |
 | — | [Annexure-I — State-wise Area Details](md/Annexure-I_State-Wise-Area-Details.md) | Town-wise area comparison (MoHUA vs State KML vs 1:2K grids); basis of the 192 figure |
 | — | [Status of AMRUT 2.0 Funds — tracker](md/Status-of-AMRUT-2.0-Funds-Tracker.md) | Empty tracking template for excess-area (>100 sqkm) payments due from states |
