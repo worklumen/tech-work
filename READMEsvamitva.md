@@ -4,9 +4,8 @@ Status, correspondence, and reference records for the **SVAMITVA Scheme** (Surve
 
 ## Current Status (Kerala)
 
-- **SoI:** 502 of 1,550 initially notified villages completed (drone flying, ORI handed over to State & NIC-GIS, ~120 TB archived at IBD&DGD & NIC GIS) and 175 Map-1 submitted. Activities halted since May 2024; formal closure proposed by SoI in August 2025 with nil financial liability.
-- **Remaining 1,048 villages:** Will not be drone-surveyed under SVAMITVA. Kerala reported existing land records for all parcels and dense tree cover hindering drone surveys; the State is instead surveying via RTK rovers under its **'EnteBhoomi'** program using the **28 CORS stations** established under SVAMITVA.
-- **Pending:** Formal written **closure/saturation letter** from Govt. of Kerala to MoPR (along with village-wise rural property tax-payer counts as proxy, on the lines of Goa).
+- **SoI:** 502 villages completed and ORI handed over; closure proposed Aug 2025 with nil financial liability.
+- **Pending:** Formal closure/saturation letter awaited from Govt. of Kerala.
 
 ## Document Index
 
